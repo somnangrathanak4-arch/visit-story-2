@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MovieHub | Movie Website</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="logo">
+        <i class="fa-solid fa-film"></i>
+        <span>Movie<span class="red">Hub</span></span>
+    </div>
+
+    <nav class="navbar">
+        <a href="#home" class="active">ទំព័រដើម</a>
+        <a href="#movies">ភាពយន្ត</a>
+        <a href="#popular">ពេញនិយម</a>
+        <a href="#categories">ប្រភេទ</a>
+        <a href="#about">អំពីយើង</a>
+    </nav>
+
+    <div class="header-right">
+
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="searchInput" placeholder="ស្វែងរកភាពយន្ត...">
+        </div>
+
+        <button class="theme-btn" id="themeBtn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <button class="menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            <i class="fa-solid fa-fire"></i>
+            ភាពយន្តពេញនិយម
+        </span>
+
+        <h1>
+            មើលភាពយន្ត<br>
+            <span>ដែលអ្នកចូលចិត្ត</span>
+        </h1>
+
+        <p>
+            ស្វែងរកភាពយន្តថ្មីៗ និងភាពយន្តពេញនិយម
+            នៅក្នុង MovieHub។ Design ស្អាត ងាយប្រើ
+            និងសាកសមសម្រាប់អ្នកស្រឡាញ់ភាពយន្ត។
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#movies" class="btn primary">
+                <i class="fa-solid fa-play"></i>
+                មើលភាពយន្ត
+            </a>
+
+            <a href="#categories" class="btn secondary">
+                <i class="fa-solid fa-layer-group"></i>
+                ប្រភេទភាពយន្ត
+            </a>
+        </div>
+
+        <div class="hero-info">
+            <span><i class="fa-solid fa-star"></i> 9.5/10</span>
+            <span>2026</span>
+            <span>Action • Adventure</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MOVIES ================= -->
+
+<section class="section" id="movies">
+
+    <div class="section-title">
+
+        <div>
+            <span class="small-title">DISCOVER</span>
+            <h2>ភាពយន្តថ្មីៗ</h2>
+        </div>
+
+        <a href="#" class="see-all">
+            មើលទាំងអស់
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+
+    <div class="movie-grid" id="movieGrid">
+
+        <!-- Movie 1 -->
+        <article class="movie-card" data-title="The Last Journey">
+
+            <div class="poster">
+
+                <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=80"
+                     alt="The Last Journey">
+
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i> 8.9
+                </div>
+
+                <button class="play-btn">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+            </div>
+
+            <div class="movie-info">
+                <h3>The Last Journey</h3>
+                <p>2026 • Action</p>
+            </div>
+
+        </article>
+
+
+        <!-- Movie 2 -->
+        <article class="movie-card" data-title="Night City">
+
+            <div class="poster">
+
+                <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=80"
+                     alt="Night City">
+
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i> 9.1
+                </div>
+
+                <button class="play-btn">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+            </div>
+
+            <div class="movie-info">
+                <h3>Night City</h3>
+                <p>2026 • Thriller</p>
+            </div>
+
+        </article>
+
+
+        <!-- Movie 3 -->
+        <article class="movie-card" data-title="Lost Galaxy">
+
+            <div class="poster">
+
+                <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=80"
+                     alt="Lost Galaxy">
+
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i> 9.3
+                </div>
+
+                <button class="play-btn">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+            </div>
+
+            <div class="movie-info">
+                <h3>Lost Galaxy</h3>
+                <p>2026 • Sci-Fi</p>
+            </div>
+
+        </article>
+
+
+        <!-- Movie 4 -->
+        <article class="movie-card" data-title="Dream World">
+
+            <div class="poster">
+
+                <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=80"
+                     alt="Dream World">
+
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i> 8.7
+                </div>
+
+                <button class="play-btn">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+            </div>
+
+            <div class="movie-info">
+                <h3>Dream World</h3>
+                <p>2026 • Fantasy</p>
+            </div>
+
+        </article>
+
+
+        <!-- Movie 5 -->
+        <article class="movie-card" data-title="Hidden Truth">
+
+            <div class="poster">
+
+                <img src="https://images.unsplash.com/photo-1518930259200-0e2b3f7b4f04?auto=format&fit=crop&w=600&q=80"
+                     alt="Hidden Truth">
+
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i> 8.8
+                </div>
+
+                <button class="play-btn">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+            </div>
+
+            <div class="movie-info">
+                <h3>Hidden Truth</h3>
+                <p>2025 • Mystery</p>
+            </div>
+
+        </article>
+
+
+        <!-- Movie 6 -->
+        <article class="movie-card" data-title="Love Story">
+
+            <div class="poster">
+
+                <img src="https://images.unsplash.com/photo-1512149177596-f817c7ef5d4c?auto=format&fit=crop&w=600&q=80"
+                     alt="Love Story">
+
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i> 8.5
+                </div>
+
+                <button class="play-btn">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+            </div>
+
+            <div class="movie-info">
+                <h3>Love Story</h3>
+                <p>2025 • Romance</p>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= POPULAR ================= -->
+
+<section class="section dark-section" id="popular">
+
+    <div class="section-title">
+
+        <div>
+            <span class="small-title">TOP MOVIES</span>
+            <h2>ភាពយន្តពេញនិយម</h2>
+        </div>
+
+    </div>
+
+
+    <div class="popular-list">
+
+        <div class="popular-item">
+
+            <span class="number">01</span>
+
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=400&q=80">
+
+            <div>
+                <h3>Dark Horizon</h3>
+                <p>Action • 2026</p>
+            </div>
+
+            <strong>
+                <i class="fa-solid fa-star"></i> 9.6
+            </strong>
+
+        </div>
+
+
+        <div class="popular-item">
+
+            <span class="number">02</span>
+
+            <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=400&q=80">
+
+            <div>
+                <h3>Future World</h3>
+                <p>Sci-Fi • 2026</p>
+            </div>
+
+            <strong>
+                <i class="fa-solid fa-star"></i> 9.4
+            </strong>
+
+        </div>
+
+
+        <div class="popular-item">
+
+            <span class="number">03</span>
+
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=400&q=80">
+
+            <div>
+                <h3>Beautiful Life</h3>
+                <p>Drama • 2025</p>
+            </div>
+
+            <strong>
+                <i class="fa-solid fa-star"></i> 9.2
+            </strong>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="section" id="categories">
+
+    <div class="section-title">
+
+        <div>
+            <span class="small-title">EXPLORE</span>
+            <h2>ជ្រើសរើសប្រភេទ</h2>
+        </div>
+
+    </div>
+
+
+    <div class="category-grid">
+
+        <a href="#" class="category action">
+            <i class="fa-solid fa-explosion"></i>
+            <span>Action</span>
+            <small>125 Movies</small>
+        </a>
+
+        <a href="#" class="category comedy">
+            <i class="fa-solid fa-face-laugh"></i>
+            <span>Comedy</span>
+            <small>98 Movies</small>
+        </a>
+
+        <a href="#" class="category romance">
+            <i class="fa-solid fa-heart"></i>
+            <span>Romance</span>
+            <small>86 Movies</small>
+        </a>
+
+        <a href="#" class="category scifi">
+            <i class="fa-solid fa-rocket"></i>
+            <span>Sci-Fi</span>
+            <small>74 Movies</small>
+        </a>
+
+        <a href="#" class="category horror">
+            <i class="fa-solid fa-ghost"></i>
+            <span>Horror</span>
+            <small>61 Movies</small>
+        </a>
+
+        <a href="#" class="category animation">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <span>Animation</span>
+            <small>55 Movies</small>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about-section" id="about">
+
+    <div class="about-image">
+
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80">
+
+    </div>
+
+    <div class="about-content">
+
+        <span class="small-title">ABOUT MOVIEHUB</span>
+
+        <h2>ពិភពភាពយន្ត<br><span>នៅក្នុងដៃអ្នក</span></h2>
+
+        <p>
+            MovieHub គឺជាគម្រោងវេបសាយសម្រាប់បង្ហាញ
+            និងស្វែងរកភាពយន្ត។ វាត្រូវបានរចនាឡើង
+            ដោយប្រើ HTML, CSS និង JavaScript។
+        </p>
+
+        <div class="stats">
+
+            <div>
+                <strong>500+</strong>
+                <span>Movies</span>
+            </div>
+
+            <div>
+                <strong>20+</strong>
+                <span>Categories</span>
+            </div>
+
+            <div>
+                <strong>1M+</strong>
+                <span>Users</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter">
+
+    <div>
+        <span class="small-title">STAY UPDATED</span>
+        <h2>ទទួលព័ត៌មានភាពយន្តថ្មីៗ</h2>
+        <p>ចុះឈ្មោះដើម្បីទទួលព័ត៌មានថ្មីៗពី MovieHub</p>
+    </div>
+
+    <form id="subscribeForm">
+
+        <input type="email"
+               id="email"
+               placeholder="បញ្ចូល Email របស់អ្នក"
+               required>
+
+        <button type="submit">
+            ចុះឈ្មោះ
+            <i class="fa-solid fa-paper-plane"></i>
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+
+            <div class="logo">
+                <i class="fa-solid fa-film"></i>
+                <span>Movie<span class="red">Hub</span></span>
+            </div>
+
+            <p>
+                វេបសាយសម្រាប់អ្នកស្រឡាញ់ភាពយន្ត។
+                ស្វែងរកភាពយន្តដែលអ្នកចូលចិត្ត។
+            </p>
+
+            <div class="social">
+
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>MovieHub</h3>
+
+            <a href="#home">ទំព័រដើម</a>
+            <a href="#movies">ភាពយន្ត</a>
+            <a href="#popular">ពេញនិយម</a>
+            <a href="#categories">ប្រភេទ</a>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>ជំនួយ</h3>
+
+            <a href="#">FAQ</a>
+            <a href="#">ទំនាក់ទំនង</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+        © 2026 MovieHub. Created for ICT Grade 10 Project.
+    </div>
+
+</footer>
+
+
+<!-- ================= MODAL ================= -->
+
+<div class="modal" id="movieModal">
+
+    <div class="modal-content">
+
+        <button class="close-modal" id="closeModal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="modal-icon">
+            <i class="fa-solid fa-play"></i>
+        </div>
+
+        <h2>MovieHub Player</h2>
+
+        <p>
+            នេះជាទំព័របង្ហាញសម្រាប់គម្រោង ICT។
+            អ្នកអាចភ្ជាប់វាទៅប្រភពវីដេអូដែលមានសិទ្ធិ
+            ដើម្បីបង្កើតប្រព័ន្ធមើលភាពយន្តពិតប្រាកដ។
+        </p>
+
+        <button class="btn primary">
+            <i class="fa-solid fa-play"></i>
+            Watch Trailer
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
